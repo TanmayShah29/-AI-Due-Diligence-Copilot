@@ -1,0 +1,23 @@
+# Core
+python-dotenv>=1.0.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+chromadb>=0.5.0
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.8.0
+
+# Document parsing
+pypdf>=4.3.0
+python-pptx>=1.0.2
+pandas>=2.2.0
+openpyxl>=3.1.0
+
+# Embeddings / provider integration
+# Install whichever provider you set via LLM_PROVIDER in .env — see README.md
+sentence-transformers>=3.0.0    # local embeddings, no API key needed
+# langchain-openai>=0.2.0        # LLM_PROVIDER=openai
+# langchain-anthropic>=0.3.0     # LLM_PROVIDER=anthropic (Claude)
+langchain-google-genai>=2.0.0  # LLM_PROVIDER=google_genai (Gemini)
+# langchain-ollama>=0.2.0        # LLM_PROVIDER=ollama (local, no API key)

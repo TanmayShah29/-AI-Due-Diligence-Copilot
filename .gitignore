@@ -1,0 +1,19 @@
+# Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Vector store / data
+.chroma/
+samples/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
