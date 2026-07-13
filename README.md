@@ -15,32 +15,32 @@ Analysts doing due diligence (VC associates, PE analysts, credit teams, corp-dev
 
 ```
                     ┌─────────────────┐
-   Filings /        │   Ingestion      │
-   Decks /   ─────► │   (parse, OCR,   │
-   Reports          │   chunk)         │
-                    └────────┬─────────┘
+   Filings /        │   Ingestion     │
+   Decks /   ─────► │   (parse, OCR,  │
+   Reports          │   chunk)        │
+                    └────────┬────────┘
                              ▼
-                    ┌─────────────────┐
+                    ┌──────────────────┐
                     │  Vector Store    │◄──── embeddings
                     │  (per-deal index)│
                     └────────┬─────────┘
                              ▼
-                    ┌─────────────────┐
+                    ┌──────────────────┐
    Analyst   ─────► │   Retriever      │
-   query             │  (hybrid search) │
+   query            │  (hybrid search) │
                     └────────┬─────────┘
                              ▼
-                    ┌─────────────────┐
+                    ┌──────────────────┐
                     │  Analysis Engine │
                     │  - Risk scan     │
                     │  - Growth scan   │
                     │  - Exec summary  │
                     └────────┬─────────┘
                              ▼
-                    ┌─────────────────┐
+                    ┌──────────────────┐
                     │  Cited Report    │
                     │  (Markdown/JSON) │
-                    └─────────────────┘
+                    └──────────────────┘
 ```
 
 ## Features
