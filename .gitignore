@@ -17,3 +17,16 @@ samples/
 # IDE
 .vscode/
 .idea/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log

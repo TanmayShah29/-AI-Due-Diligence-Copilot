@@ -21,3 +21,4 @@ sentence-transformers>=3.0.0    # local embeddings, no API key needed
 # langchain-anthropic>=0.3.0     # LLM_PROVIDER=anthropic (Claude)
 langchain-google-genai>=2.0.0  # LLM_PROVIDER=google_genai (Gemini)
 # langchain-ollama>=0.2.0        # LLM_PROVIDER=ollama (local, no API key)
+# langchain-groq>=0.2.0          # LLM_PROVIDER=groq
